@@ -216,13 +216,34 @@
 
   </div>
 
-  <!-- Derechos -->
+  <!-- Derechos + crédito Atemporal -->
+  <style>
+    .atp-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px;padding:0 16px 28px}
+    .atp-badge{display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 18px;border-radius:999px;
+      background:rgba(59,39,87,.35);border:1px solid rgba(160,130,210,.28);color:#f0ece8;text-decoration:none;
+      box-shadow:0 0 0 0 rgba(140,100,200,0);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background-color .25s,border-color .25s}
+    .atp-badge:hover,.atp-badge:focus-visible{transform:translateY(-1px);background:#3b2757;border-color:rgba(160,130,210,.5);box-shadow:0 6px 22px -8px rgba(140,100,200,.5)}
+    .atp-badge:focus-visible{outline:2px solid #f0ece8;outline-offset:3px}
+    .atp-label{font-size:13px;line-height:1;opacity:.6;white-space:nowrap;transition:opacity .25s}
+    .atp-logo{height:20px;width:auto;display:block;opacity:.9;transition:opacity .25s}
+    .atp-arrow{width:14px;height:14px;opacity:.5;transition:transform .25s cubic-bezier(.2,.8,.2,1),opacity .25s}
+    .atp-badge:hover .atp-label,.atp-badge:hover .atp-logo,.atp-badge:hover .atp-arrow{opacity:1}
+    .atp-badge:hover .atp-arrow{transform:translate(2px,-2px)}
+    @media (max-width:640px){.atp-bar{flex-direction:column}}
+    @media (prefers-reduced-motion:reduce){.atp-badge,.atp-arrow{transition:none}.atp-badge:hover{transform:none}.atp-badge:hover .atp-arrow{transform:none}}
+  </style>
   <div class="w-full text-slate-600 flex flex-col">
-    <hr class="border-t w-full border-slate-800 mb-5">
-    <p class="text-center mb-5"> &copy; <span id="current-year"></span> JC Barandas • Desarrollado por
-      <a class="hover:text-blue-600 transition-all underline"
-        href="https://wa.me/5491153855217?text=Hola%2C%20vi%20la%20web%20de%20JC%20Barandas%20y%20ten%C3%ADa%20una%20consulta%20sobre%20un%20desarrollo."
-        target="_blank">TizDigital</a>.</p>
+    <hr class="border-t w-full border-slate-800 mb-6">
+    <div class="atp-bar">
+      <p class="text-center">&copy; <span id="current-year"></span> JC Barandas</p>
+      <a class="atp-badge"
+        href="https://atemporalweb.com/?utm_source=jcbarandas.com.ar&amp;utm_medium=referral&amp;utm_campaign=credito-footer"
+        target="_blank" rel="noopener" aria-label="Sitio diseñado y desarrollado por Atemporal (abre en otra pestaña)">
+        <span class="atp-label">Sitio diseñado por</span>
+        <svg class="atp-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="13.467 57.499 311.376 86.02"><path fill="#f0ece8" stroke="#f0ece8" stroke-width="1.4" stroke-linejoin="miter" stroke-miterlimit="8" d="M46.862 103.367C46.800 106.963 43.700 110.000 39.546 110.000C37.004 110.000 35.640 108.884 35.640 106.591C35.640 103.987 37.128 102.685 41.716 101.817C44.692 101.259 46.118 100.825 46.924 100.019ZM54.983 114.960L54.983 95.679C54.983 87.992 51.635 83.652 41.964 83.652C32.169 83.652 28.697 88.054 28.573 94.377L36.074 94.377C36.446 91.649 37.934 89.852 41.592 89.852C44.754 89.852 46.738 91.030 46.738 93.013C46.738 95.121 45.622 95.927 41.592 96.485C33.471 97.601 27.581 98.593 27.581 107.396C27.581 112.356 30.805 115.766 37.748 115.766C41.840 115.766 45.064 114.340 46.986 112.232C47.048 113.162 47.234 114.216 47.482 114.960Z M77.075 102.809C77.075 106.591 75.587 108.760 72.363 108.760C69.078 108.760 67.714 106.529 67.714 102.685L67.714 90.162L84.577 90.162L84.577 84.458L67.714 84.458L67.714 76.212L59.778 76.212L59.778 103.491C59.778 110.062 63.312 115.766 72.239 115.766C80.857 115.766 84.577 110.000 84.577 103.553L84.577 94.873L77.075 94.873Z M96.749 96.733C97.059 92.517 99.725 90.038 102.949 90.038C106.110 90.038 109.086 92.207 109.210 96.733ZM117.518 101.817C117.518 89.728 112.558 83.652 103.197 83.652C93.835 83.652 88.442 89.728 88.442 99.151C88.442 110.186 93.525 115.766 103.693 115.766C110.202 115.766 115.224 112.232 117.084 105.971L108.776 105.971C108.218 108.078 105.924 109.380 103.321 109.380C99.353 109.380 96.749 106.405 96.501 101.817Z M165.214 114.960L165.214 93.819C165.214 88.116 160.936 83.652 154.799 83.652C150.955 83.652 148.227 85.140 146.553 88.488C144.197 84.954 142.213 83.652 138.060 83.652C134.030 83.652 131.178 84.892 129.132 88.922L129.132 84.458L121.569 84.458L121.569 114.960L129.628 114.960L129.628 96.423C129.628 92.455 131.302 90.472 134.526 90.472C138.060 90.472 139.362 91.711 139.362 96.609L139.362 114.960L147.421 114.960L147.421 96.733C147.421 93.013 149.591 90.224 152.567 90.224C155.419 90.224 157.340 92.827 157.340 96.485L157.340 114.960Z M183.958 108.884C179.494 108.884 177.200 105.599 177.200 98.965C177.200 93.819 180.176 90.224 184.020 90.224C188.050 90.224 190.902 94.005 190.902 99.461C190.902 105.723 188.670 108.884 183.958 108.884ZM177.510 129.405L177.510 110.992C179.804 114.216 182.780 115.766 186.562 115.766C194.435 115.766 199.085 109.256 199.085 100.019C199.085 89.728 193.567 83.652 185.880 83.652C182.160 83.652 179.308 85.078 177.386 88.178L177.324 84.458L169.575 84.458L169.575 129.405Z M218.263 109.008C213.365 109.008 210.886 105.909 210.886 99.709C210.886 93.509 213.365 90.472 218.263 90.472C223.161 90.472 225.641 93.509 225.641 99.709C225.641 105.909 223.161 109.008 218.263 109.008ZM218.263 115.766C227.748 115.766 233.762 109.380 233.762 99.709C233.762 89.976 227.810 83.652 218.263 83.652C208.592 83.652 202.578 90.038 202.578 99.709C202.578 109.194 208.406 115.766 218.263 115.766Z M245.997 114.960L245.997 99.089C245.997 94.191 248.414 91.711 253.374 91.711C254.118 91.711 254.862 91.773 255.606 91.897L255.606 83.652L254.552 83.652C251.266 83.652 248.166 84.024 245.501 88.116L245.501 84.458L237.937 84.458L237.937 114.960Z M276.086 103.367C276.024 106.963 272.924 110.000 268.770 110.000C266.228 110.000 264.865 108.884 264.865 106.591C264.865 103.987 266.352 102.685 270.940 101.817C273.916 101.259 275.342 100.825 276.148 100.019ZM284.207 114.960L284.207 95.679C284.207 87.992 280.860 83.652 271.188 83.652C261.393 83.652 257.921 88.054 257.797 94.377L265.299 94.377C265.671 91.649 267.158 89.852 270.816 89.852C273.978 89.852 275.962 91.030 275.962 93.013C275.962 95.121 274.846 95.927 270.816 96.485C262.695 97.601 256.805 98.593 256.805 107.396C256.805 112.356 260.029 115.766 266.972 115.766C271.064 115.766 274.288 114.340 276.210 112.232C276.272 113.162 276.458 114.216 276.706 114.960Z"/><path fill="#f0ece8" d="M288.313 71.613L298.703 81.949L298.703 115.660L288.313 115.660Z M299.782 105.395H310.729V115.660H299.782Z"/></svg>
+        <svg class="atp-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
   </div>
 </footer>
 

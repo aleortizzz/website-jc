@@ -1,6 +1,6 @@
 # JC Barandas — Sitio Web
 
-Sitio web de presentación/portfolio para **JC Barandas**, una empresa dedicada a la fabricación e instalación de **barandas de acero inoxidable y vidrio templado**. Desarrollado por *TizDigital*.
+Sitio web de presentación/portfolio para **JC Barandas**, una empresa dedicada a la fabricación e instalación de **barandas de acero inoxidable y vidrio templado**. Desarrollado por *Atemporal* (antes TizDigital).
 
 ## Objetivo del sitio
 
@@ -135,7 +135,9 @@ Regla del proyecto: **toda imagen nueva que se suba al sitio pasa por esto antes
 - [x] **Publicado el 2026-10-21** (`cambios-seo-cliente` → `main`, deploy a Ferozo OK). Medir en Search Console a las ~4 semanas (~2026-11-18).
 - [x] Search Console: sitemap reenviado (2026-10-21) y línea base bajada (local, no se commitea: `jcbarandas.com.ar-audit/gsc-baseline-2026-10-21/BASELINE.md`). Antes (28 d, 09-22→10-19): 22 clics, 395 impresiones, CTR 5,6 %, pos. 6,0; casi todo de marca, 0 clics no marca. Acceso a la API: login propio con `gcloud auth application-default login` + proyecto de cuota `asiste-509601` (no usar la cuenta de servicio de rpmedium de `GOOGLE_APPLICATION_CREDENTIALS`).
 - [x] `/quienes-somos` indexada el mismo 2026-10-21. Se pidió indexación a mano de la home (Google la había rastreado antes del deploy). Medir de nuevo ~2026-11-21 (período 10-22→11-18). **Guía completa para hacerlo (paso a paso, accesos, script de comparación): `jcbarandas.com.ar-audit/HANDOFF-medicion-noviembre.md`** (local, no se commitea). Antes de medir, **preguntarle al usuario la fecha de inicio de los ads**.
-- [ ] **Ads**: el cliente va a empezar a pagar anuncios. Anotar la **fecha de inicio** y pedir que los links lleven UTM (`utm_source=google&utm_medium=cpc`). Search Console no cuenta clics pagos, pero los ads inflan las búsquedas de marca ("jc barandas") → en la medición, juzgar los cambios SEO por las consultas **no marca** (base 28 d: 0 clics, 63 impresiones) y mirar la marca aparte. Números chicos: en 1 mes es tendencia, revisar también a los 2-3 meses.
+- [x] **Ads**: al final el cliente no hizo anuncios (confirmado 2026-12-10).
+- [x] **Medición hecha el 2026-12-10** (local: `jcbarandas.com.ar-audit/gsc-after-2026-12-10/COMPARACION.md`). 28 d (10-22→11-18 contra la base): clics 22 → 42, impresiones 395 → 823. Ventana larga de 47 d: impresiones no marca 68 → 283, consultas no marca en top 10 22 → 55, primeros clics no marca. Las 13 URLs indexadas. Tendencia buena, con números chicos. Oportunidad: "barandas de vidrio" en la posición 27.
+- [ ] **Próxima medición: enero/febrero 2027**, mismo procedimiento (`HANDOFF-medicion-noviembre.md` + `compare_gsc.py`), contra las dos ventanas ya bajadas.
 - [x] Al deployar se vio que el IIS de Ferozo **no servía `.webp`** (404 en todas las fotos): se agregó su `mimeMap` en `web.config`. Si se usa otra extensión nueva (`.avif`, `.woff2`, etc.), declararla ahí también — Hostinger (prueba) no tiene este problema, así que no se nota hasta producción.
 - [~] Fotos (pedidas al cliente): frente de la fábrica ya puesto en Quiénes somos (2026-10-21, arriba del mapa). Faltan fotos del interior (soldadura, máquinas, producción) y el banner horizontal de Haras. Costa Esmeralda ya está.
 - [x] Respuestas del cliente (2026-10-06), aplicadas: visita sin costo hasta 40 km; presupuesto por WhatsApp sin visita obligatoria (FAQ nueva + "¿Cómo se cotiza?" en modelos); años Haras 2024 / Tigre 2025 / Talar 2023 (ficha en cada proyecto); personal con seguros reglamentarios y maquinaria; apoyo telefónico para instalaciones en el interior. No tienen promociones bancarias (no se publica).
